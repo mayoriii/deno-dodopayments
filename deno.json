@@ -1,0 +1,10 @@
+{
+  "imports": {
+    "@dudasaus/env-or-throw": "jsr:@dudasaus/env-or-throw@^1.0.1",
+    "@std/uuid": "jsr:@std/uuid@^1.1.1",
+    "dodopayments": "npm:dodopayments@^2.32.0"
+  },
+  "tasks": {
+    "dev": "deno run -A --env --watch main.ts"
+  }
+}
